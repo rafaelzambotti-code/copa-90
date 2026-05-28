@@ -1,0 +1,278 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #ececec;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.faixa-topo{
+    background-color: #03043f;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.navbar{
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img{
+    width: 60px;
+}
+
+.logo h1{
+    font-size: 35px;
+    color: #0a0a3d;
+    font-family: 'Anton', sans-serif;
+    letter-spacing: 1px;
+}
+
+.logo span{
+    color: #63ff3c;
+}
+
+.menu{
+    display: flex;
+    gap: 60px;
+    list-style: none;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.menu li:hover{
+    color: #63ff3c;
+}
+
+.menu li{
+    cursor: pointer;
+}
+
+.banner{
+    position: relative;
+    width: 100%;
+    height: 700px;
+    overflow: hidden;
+}
+
+.banner img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.escuro{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.45);
+}
+
+.texto-banner{
+    position: absolute;
+    top: 120px;
+    left: 60px;
+    color: white;
+}
+
+.tag{
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-family: 'Anton', sans-serif;
+    letter-spacing: 1px;
+}
+
+.texto-banner h1{
+    font-family: 'Anton', sans-serif;
+    font-size: 85px;
+    line-height: 95px;
+    margin-bottom: 30px;
+    max-width: 900px;
+}
+
+.subtitulo{
+    font-size: 45px;
+    font-weight: 300;
+}
+
+.conteudo{
+    padding: 60px;
+}
+
+.autor{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.autor img{
+    width: 70px;
+}
+
+.autor h2{
+    font-size: 35px;
+    font-weight: 400;
+}
+
+.autor p{
+    margin-top: 10px;
+    font-size: 30px;
+}
+
+.texto{
+    max-width: 1100px;
+}
+
+.texto p{
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 35px;
+    color: #222;
+}
+
+footer{
+    background-color: #03043f;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h3{
+    font-size: 35px;
+    margin-bottom: 15px;
+    font-family: 'Anton', sans-serif;
+}
+
+footer span{
+    color: #63ff3c;
+}
+
+footer p{
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+@media(max-width: 900px){
+
+    .navbar{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu{
+        gap: 20px;
+        font-size: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .banner{
+        height: 500px;
+    }
+
+    .texto-banner{
+        top: 90px;
+        left: 25px;
+    }
+
+    .tag{
+        font-size: 18px;
+    }
+
+    .texto-banner h1{
+        font-size: 45px;
+        line-height: 55px;
+    }
+
+    .subtitulo{
+        font-size: 24px;
+    }
+
+    .conteudo{
+        padding: 30px 20px;
+    }
+
+    .autor{
+        align-items: flex-start;
+    }
+
+    .autor img{
+        width: 50px;
+    }
+
+    .autor h2{
+        font-size: 24px;
+    }
+
+    .autor p{
+        font-size: 18px;
+    }
+
+    .texto p{
+        font-size: 22px;
+    }
+
+}
+
+@media(max-width: 500px){
+
+    .faixa-topo{
+        font-size: 10px;
+    }
+
+    .logo h1{
+        font-size: 25px;
+    }
+
+    .logo img{
+        width: 45px;
+    }
+
+    .menu{
+        font-size: 12px;
+
+        gap: 12px;
+    }
+
+    .banner{
+        height: 420px;
+    }
+
+    .texto-banner{
+        top: 70px;
+        left: 18px;
+    }
+
+    .texto-banner h1{
+        font-size: 34px;
+
+        line-height: 42px;
+    }
+
+    .subtitulo{
+        font-size: 18px;
+    }
+
+    .texto p{
+        font-size: 18px;
+    }
+
+}
